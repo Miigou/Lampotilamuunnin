@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lämpötilamuunnin</title>
+</head>
+<body>
+    <h1>Lämpötilamuunnin</h1>
+    <div>
+        <select id="myDropdown">
+            <option value="ctf">Celsius -> Fahrenheit</option>
+            <option value="ftc">Fahrenheit -> Celsius</option>
+        </select>
+    </div>
+
+<div>
+    <form>
+        <input type="number" id="lampotilaSyote" placeholder="Syötä lämpötila">
+        <button type="button" class="button" onclick="muunnaLampotila()">Muunna</button>
+    </form>
+    <div id="tulos"></div>
+</div>
+
+<div>
+    <input type="radio" id="desimaali1" name="desimaalit" value = "1">
+    <label for="desimaali1">1 desimaali</label>    
+</div>
+
+<div>
+    <input type="radio" id ="desimaali2" name="desimaalit" value="2">
+    <label for="desimaali2">2 desimaalia</label>
+</div>
+
+<div>
+    <input type="radio" id="desimaali3" name="desimaalit" value = "3">
+    <label for="desimaali3">3 desimaalia</label>
+</div>
+
+    <script src="main.js"></script>
+</body>
+</html>
